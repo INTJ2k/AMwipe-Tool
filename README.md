@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="banner.gif" alt="AMwipe Tool" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://dispatcharabic.com"><img src="https://img.shields.io/badge/dispatcharabic.com-ff3d8b?style=for-the-badge" alt="dispatcharabic.com" /></a>
+  <a href="https://discord.gg/ardip"><img src="https://img.shields.io/badge/Discord-0b0b0d?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/INTJ2k/AMwipe-Tool/releases"><img src="https://img.shields.io/badge/Download-c8102e?style=for-the-badge" alt="Download" /></a>
+</p>
+
 # AMwipe Tool
 
 أداة جاهزة للتحميل. هالصفحة ما فيها كود مصدري.
